@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Group 3 RPG Project/Group 3 RPG Project.vcxproj" />
+</Solution>
